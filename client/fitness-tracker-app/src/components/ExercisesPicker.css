@@ -1,0 +1,22 @@
+.exercise-picker {
+  background-color: var(--bg-card);
+  padding: 20px;
+  border: 1px dashed var(--border);
+  margin-top: 20px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.exercise-picker select {
+  width: 100%;
+  padding: 10px;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
